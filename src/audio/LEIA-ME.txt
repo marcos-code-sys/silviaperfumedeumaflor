@@ -1,0 +1,8 @@
+Coloque aqui o arquivo de áudio com o nome exato:
+
+    sorri_sou_rei.mp3
+
+(ou ajuste o atributo src da tag <audio> no index.html para o nome do arquivo que você usar)
+
+Eu não posso baixar ou embutir a música por conta de direitos autorais —
+você precisa adicionar o arquivo mp3 manualmente, de uma fonte que você já possua/tenha licença de uso.
